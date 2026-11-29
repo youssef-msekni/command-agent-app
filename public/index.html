@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Service client</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="avatar big">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14a2 2 0 0 0 2 2h1v-5H6a2 2 0 0 0-2 2zm16 0a2 2 0 0 1-2 2h-1v-5h1a2 2 0 0 1 2 2zM17 16v1a3 3 0 0 1-3 3h-2"/></svg>
+        <span class="online"></span>
+      </div>
+      <div class="titles">
+        <h1>Service client</h1>
+        <p>Assistance commandes • répond en quelques secondes</p>
+      </div>
+      <button id="newChat" class="icon-btn" title="Nouvelle conversation" aria-label="Nouvelle conversation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="scroller" class="scroller">
+    <div id="messages" class="messages" aria-live="polite"></div>
+  </main>
+
+  <footer class="footer">
+    <form id="form" class="composer" autocomplete="off">
+      <textarea id="input" rows="1" placeholder="Écrivez votre message..." aria-label="Message"></textarea>
+      <button type="submit" id="sendBtn" class="send" aria-label="Envoyer" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-4 16-4-7-8-1z"/></svg>
+      </button>
+    </form>
+    <p class="note">Assistant automatique : vérifiez les informations importantes auprès d'un conseiller.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
